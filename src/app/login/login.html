@@ -1,0 +1,22 @@
+<main>
+  <mat-card>
+    <div class="bg-black">
+      <mat-card-title class="text-3xl font-bold underline"> Iniciar Sesion </mat-card-title>
+      <mat-card-content>
+        <form [formGroup]="loginform" (ngSubmit)="onSubmit()">
+          <mat-form-field>
+            <mat-label>Correo</mat-label>
+            <input matInput formControlName="email" type="email" />
+          </mat-form-field>
+
+          <mat-form-field>
+            <mat-label>Contraseña</mat-label>
+            <input matInput formControlName="password" type="password" />
+          </mat-form-field>
+
+          <button matButton="filled">Iniciar Sesion</button>
+        </form>
+      </mat-card-content>
+    </div>
+  </mat-card>
+</main>
